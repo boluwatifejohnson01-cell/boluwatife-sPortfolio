@@ -1,5 +1,7 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 @import url("https://fonts.googleapis.com/css2?family=Scoutie+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
 #root {
   width: 100%;
   max-width: 100%;
@@ -13,6 +15,7 @@
 body {
   font-family: "Scoutie Sans", sans-serif;
   background-color: #f59e0b05;
+  @apply bg-[#fff8f0] dark:bg-[#120a0c];
 }
 
 @theme {

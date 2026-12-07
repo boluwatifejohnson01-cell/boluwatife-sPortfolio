@@ -28,11 +28,11 @@ const HeroSection: React.FC = () => {
             Hello I'm....
           </p>
           <div className="flex flex-col gap-4 items-center md:items-start">
-            <h1 className="text-[#67011c] md:text-[50px] font-black text-[34px] leading-8 md:leading-15 animate-bounce-slow text-center md:text-start">
+            <h1 className="text-[#67011c] dark:text-[#67011c]/90 md:text-[50px] font-black text-[34px] leading-8 md:leading-15 animate-bounce-slow text-center md:text-start">
               Johnson <br />
-              <span className="text-[#0d0205] ">Boluwatife</span>
+              <span className="text-[#0d0205] dark:text-white">Boluwatife</span>
             </h1>
-            <h2 className="text-[#000000] font-bold text-[18px] md:text-[20px] text-start inline-block whitespace-nowrap">
+            <h2 className="text-[#000000] dark:text-white font-bold text-[18px] md:text-[20px] text-start inline-block whitespace-nowrap">
               {typedText}
               <span className="animate-blink">|</span>
             </h2>
@@ -45,36 +45,39 @@ const HeroSection: React.FC = () => {
           <div className="flex gap-3">
             <Link
               to="/myprojects"
-              className="w-35 md:w-40 h-10 md:h-12 border border-[#eb7e14] rounded-[10px] flex items-center justify-center text-[14px] md:text-[16px] text-[#0d0205] cursor-pointer px-1 hover:bg-[#eb7e14] hover:text-white font-medium hover:border-none"
+              className="w-35 md:w-40 h-10 md:h-12 border border-[#eb7e14] rounded-[10px] flex items-center justify-center text-[14px] md:text-[16px] text-[#0d0205] dark:text-white cursor-pointer px-1 hover:bg-[#eb7e14] hover:text-white font-medium hover:border-none"
             >
               View My Projects
             </Link>
             <Link
               to="/contact"
-              className="w-25 md:w-35 h-10 md:h-12 border border-[#1f0000] rounded-[10px] flex items-center justify-center  text-[14px] md:text-[16px] text-[#0d0205] cursor-pointer hover:bg-[#67011c] hover:text-white font-medium hover:border-none"
+              className="w-25 md:w-35 h-10 md:h-12 border border-[#1f0000] dark:border-white rounded-[10px] flex items-center justify-center text-[14px] md:text-[16px] text-[#0d0205] dark:text-white cursor-pointer hover:bg-[#67011c] hover:text-white font-medium hover:border-none"
             >
               Let's Talk
             </Link>
           </div>
         </div>
 
-        <LogoCarousel
-          slides={[
-            <img
-              src={cloudinarylogo}
-              alt="Cloudinary"
-              className="w-10 md:w-20"
-            />,
-            <img src={vscodeLogo} alt="VS Code" className="w-12 md:w-20" />,
-            <img src={reactpic} alt="React" className="w-20 md:w-35" />,
-            <img src={js} alt="JavaScript" className="w-10 md:w-20" />,
-            <img src={expressLogo} alt="Express" className="w-10 md:w-20" />,
-            <img src={mongodbLogo} alt="MongoDB" className="w-10 md:w-20" />,
-          ]}
-        />
+        {/* light panel keeps dark logos (Express, VS Code) visible in dark mode */}
+        <div className="rounded-2xl dark:bg-white/90 dark:px-4 dark:py-2">
+          <LogoCarousel
+            slides={[
+              <img
+                src={cloudinarylogo}
+                alt="Cloudinary"
+                className="w-10 md:w-20"
+              />,
+              <img src={vscodeLogo} alt="VS Code" className="w-12 md:w-20" />,
+              <img src={reactpic} alt="React" className="w-20 md:w-35" />,
+              <img src={js} alt="JavaScript" className="w-10 md:w-20" />,
+              <img src={expressLogo} alt="Express" className="w-10 md:w-20" />,
+              <img src={mongodbLogo} alt="MongoDB" className="w-10 md:w-20" />,
+            ]}
+          />
+        </div>
       </div>
 
-      <div className="z-21 w-60 h-60 md:w-100 md:h-100 rounded-full overflow-hidden">
+      <div className="z-21 w-60 h-60 md:w-100 md:h-100 rounded-full overflow-hidden dark:ring-4 dark:ring-[#eb7e14]">
         <div className="">
           <img src={myPic} alt="" className="w-full md:w-full" />
         </div>
