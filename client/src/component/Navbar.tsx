@@ -18,7 +18,7 @@ const Navbar: React.FC = () => {
   const [isDark, setIsDark] = useState<boolean>(() => {
     const savedTheme = localStorage.getItem("theme");
     if (savedTheme) {
-      return savedTheme === "dark";
+      return savedTheme === "light";
     }
     return window.matchMedia("(prefers-color-scheme:dark)").matches;
   });
