@@ -51,7 +51,7 @@ const AboutMePage: React.FC = () => {
           </div>
         </div>
 
-        <hr className="border border-[#1f0000]/80 w-50% md:hidden" />
+        <hr className="border border-[#1f0000]/80 dark:border-white/40 w-50% md:hidden" />
 
         <div className="flex items-center gap-2">
           <div className="bg-[#1f0000] dark:bg-[#eb7e14] w-10 h-10 flex justify-center items-center">
@@ -63,7 +63,7 @@ const AboutMePage: React.FC = () => {
           </div>
         </div>
 
-        <hr className="border border-[#1f0000]/80 w-50% md:hidden" />
+        <hr className="border border-[#1f0000]/80 dark:border-white/40 w-50% md:hidden" />
 
         <div className="flex items-center gap-2">
           <div className="bg-[#1f0000] dark:bg-[#eb7e14] w-10 h-10 flex justify-center items-center">
